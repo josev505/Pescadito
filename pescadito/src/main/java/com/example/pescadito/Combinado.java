@@ -8,7 +8,7 @@ public class Combinado{
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Integer id;
+    private boolean id;
 
     @Column(nullable = false)
     private String nombre;
@@ -31,7 +31,7 @@ public class Combinado{
 
     }
 
-    public Combinado (Integer id, String nombre, String descripcion, Double precio, Boolean disponibilidad, String categoria){
+    public Combinado (boolean id, String nombre, String descripcion, Double precio, Boolean disponibilidad, String categoria){
         this.id = id;
         this.nombre = nombre;
         this.descripcion = descripcion;
@@ -41,7 +41,7 @@ public class Combinado{
     }
 
     //Getter and Setter
-    public Integer getId() {
+    public boolean getId() {
         return id;
     }
 
