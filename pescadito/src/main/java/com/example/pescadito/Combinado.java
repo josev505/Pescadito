@@ -81,7 +81,7 @@ public class Combinado{
         this.disponible = disponible;
     }
 
-    public String getCategoria() {
+    public static String getCategoria() {
         return categoria;
     }
 
