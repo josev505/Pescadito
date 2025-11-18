@@ -23,7 +23,7 @@ public class Combinado{
     private Boolean disponible;
 
     @Column(nullable = false)
-    private String categoria;
+    private static String categoria;
 
 
     //Constructor
